@@ -1,0 +1,31 @@
+a {
+     list-style-type: none;
+    text-decoration: none;
+}
+header {
+    
+}
+.active {
+    display: flex;
+    padding: 0px 0px 0px 1200px;
+    font-size: 17px;
+    gap: 20px;
+    
+}
+#home1234 {
+    padding: 0px 300px 0px 0px;
+    
+}
+
+    
+
+.card {
+    position: relative;
+
+}
+ #big  {
+    
+}
+
+
+   
